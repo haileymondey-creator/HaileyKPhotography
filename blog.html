@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            background-color: #E2CF78;
+            color: #aaba9e;
+            font-size: large;
+     }
+        
+        /* Header and navigation styling (simplified) */
+        header {
+            background-color: #E2CF78;
+            color: #aaba9e;
+            padding: 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        h1 {
+            color:#001b2e;
+            font-size: xx-large;
+        }
+        
+        /* Two-column layout */
+        .row::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        
+        .leftcolumn {
+            float: left;
+            width: 75%; /* Main content area */
+            padding: 20px;
+        }
+        
+        .rightcolumn {
+            float: left;
+            width: 25%; /* Sidebar area */
+            padding: 20px;
+        }
+        
+        /* Card effect for articles and sidebar sections */
+        .card {
+            background-color: #001b2e;
+            padding: 20px;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px #E2CF78;
+        }
+        
+        .card img {
+            width: 50%; /* Make images responsive within the card */
+            height: auto;
+        }
+        
+        /* Footer styling */
+        footer {
+            padding: 20px;
+            text-align: center;
+            background: #333;
+            color: #A4AA83;
+            margin-top: 20px;
+        }
+        
+        /* Add media queries for responsiveness */
+        @media screen and (max-width: 800px) {
+            .leftcolumn, .rightcolumn {
+                width: 100%;
+                padding: 0;
+            }
+        }
+        .topnav {
+            overflow: hidden;
+            background-color: none;
+            color: white;
+          }
+          
+          /* Navbar links */
+          .topnav a {
+            float: right;
+            justify-content: baseline;
+            color: #001b2e;
+            text-align: center;
+            padding: 5px 10px;
+            text-decoration:wavy;
+            font-size: 20px;
+            font-family:'Courier New', Courier, monospace;
+          }
+
+
+
+    </style>
+</head>
+<body>
+    <header> 
+        <header> 
+            <section>
+                <div class="contact-content">
+                        <div class="bg-img">
+                            <div class="container">
+                              <div class="topnav">
+                                <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/featuredcategories.html"> Featured Categories</a>
+                                <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/reviews.html">Reviews</a>
+                                <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/blog.html">Blog</a>
+                                <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/pricing2.html">Pricing</a>
+                                <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/gallery.html">Gallery</a>
+                                <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/contact.html">Contact</a>
+                                <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/about.html">About the Artist</a>
+                                <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/index1.html">Home</a> 
+                              </div>
+                            </div>
+                        </div>
+                        <h1>Blog</h1>
+                    </section>
+
+
+    </header>
+    <main class="row">
+        <div class="leftcolumn">
+            <!-- Blog Post Card 1 -->
+            <div class="card">
+                <h2>St. Andrews State Park</h2>
+                <h5>Date, July 21, 2022</h5>
+                <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3545.jpg" alt="Teen jumoing from St. Andrews Rocks">
+                <p>St. Andrews State Park is one of the most beautiful places to shoot photos. It offers many diffrent backdrops that make each photo very memorable. I love to shoot photos here and I think that is a fanfavorite. </p>
+            </div>
+
+            <!-- Blog Post Card 2 -->
+            <div class="card">
+                <h2>Carl Gray Park</h2>
+                <h5>Date, May 5, 2025</h5>
+                <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_4036.jpg" alt="Boy at Sunset">
+                <p>Carl Gray Park is known mostly for those who want to take a quick swim or put their boats in for a day of fun. While there may not be much going on, you can find that the simpliest places offer the most beautiful scenes.</p>
+                
+            </div>
+            <!-- More posts here -->
+        </div>
+
+        <div class="rightcolumn">
+            <div class="card">
+                <h3>About Me</h3>
+                <p> I love to go around to all places and try to find the beauty in the simplicity.</p>
+            </div>
+            <div class="card">
+                <h3>Lynn Haven Bayou Park and Reserve</h3>
+                <h5>Date, July 31, 2022 </h5>
+                <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3378.jpg" alt="Young man posing">
+                <p> Looking for a beautiful place to enjoy the day? How about a place to capture a wooded area themed image? Lynn haven Bayou Preserve and Park is a great place to enjoy nature and all things that it has to offer.  </p>
+               
+            </div>
+    </main>
+</body>
+</html>

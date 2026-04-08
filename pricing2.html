@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Photography Pricing</title>
+<style>
+    body {
+        background-color: #aaba9e;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: large;
+    }
+
+
+    .grid-wrapper {
+      display: grid; 
+      grid-template-columns: 1fr 1fr;
+      gap: 50px; 
+      text-align: center;
+    }
+    
+    .container-left, .container-right {
+      padding: 10px;
+      border: 10px solid #ccc;
+      background-color: #aaba9e;
+     
+    }
+    
+      
+      /* Individual plan styling */
+      .pricing-plan {
+        border: 1px solid white;
+        margin: 10px;
+        padding: 50px;
+        text-align: center;
+        width: 30%;
+      }
+      
+      /* Featured plan styling */
+      .pricing-plan.featured {
+        border-color: #fffacc;
+        border: 20px;
+        box-shadow: 0 10px 15px 0 #fffacc;
+        text-align: center;
+      }
+      
+      /* Button styling */
+      .cta-button {
+        background-color: #007bff;
+        color: white;
+        padding: 10px 25px;
+        border: none;
+        cursor: pointer;
+        font-family: 'Courier New', Courier, monospace;
+      }
+      .topnav {
+        overflow: hidden;
+        background-color: rgba(248, 247, 247, 0.1); /* Semi-transparent background */
+        color: white;
+      }
+      
+      /* Navbar links */
+      .topnav a {
+        float: right;
+        justify-content: baseline;
+        color: white;
+        text-align: center;
+        padding: 5px 10px;
+        text-decoration:wavy;
+        font-size: 20px;
+        font-family:'Courier New', Courier, monospace;
+      }
+
+
+
+
+</style>
+</head>
+<body>
+  <header>
+       <section>
+          <div class="contact-content">
+              <div class="bg-img">
+                  <div class="container">
+                    <div class="topnav">
+                      <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/featuredcategories.html"> Featured Categories</a>
+                      <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/reviews.html">Reviews</a>
+                      <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/blog.html">Blog</a>
+                      <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/pricing2.html">Pricing</a>
+                      <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/gallery.html">Gallery</a>
+                      <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/contact.html">Contact</a>
+                      <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/about.html">About the Artist</a>
+                      <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/index1.html">Home</a> 
+                    </div>
+                  </div>
+              </div>
+              <h1> Pricing</h1>
+          </section>
+  </header>
+
+  <div class="grid-wrapper">
+    <div class="container-left">
+      <div class="pricing-plan">
+    <h2>Package One</h2>
+    <p class="price">$150</p>
+    <ul>
+      <li>30 minute session</li>
+      <li>10 edited photos</li>
+      <li>Online gallery</li>
+    </ul>
+    <button class="cta-button">Choose Plan</button>
+  </div>
+
+  <div class="pricing-plan featured">
+    <h2>Package Two</h2>
+    <p class="price">$200</p>
+    <ul>
+      <li>1 hour session</li>
+      <li>20 edited photos</li>
+      <li>Online gallery</li>
+      
+    </ul>
+    <button class="cta-button">Choose Plan</button>
+  </div>
+
+  <div class="pricing-plan">
+    <h2>Package Three</h2>
+    <p class="price">$300</p>
+    <ul>
+      <li>1 hour 15 minute session</li>
+      <li>30 edited photos</li>
+      <li>Online gallery</li>
+    </ul>
+    <button class="cta-button">Choose Plan</button>
+  </div>
+ </div>
+    <div class="container-right">
+      <div class="pricing-plan">
+    <h2>Package Four</h2>
+    <p class="price">$350</p>
+    <ul>
+      <li>1 hour 30 minute session</li>
+      <li> 40 edited photos</li>
+      <li>Online gallery</li>
+    </ul>
+    <button class="cta-button">Choose Plan</button>
+  </div>
+
+  <div class="pricing-plan">
+    <h2>Package Five</h2>
+    <p class="price">$400</p>
+    <ul>
+      <li>2 hour session</li>
+      <li>50 edited photos</li>
+      <li>Online gallery</li>
+    </ul>
+    <button class="cta-button">Choose Plan</button>
+  </div>
+
+  <div class="pricing-plan">
+    <h2>Package Six</h2>
+    <p class="price">$500+</p>
+    <ul>
+      <li>3 hour session</li>
+      <li>100 edited photos</li>
+      <li>Online gallery</li>
+    </ul>
+    <button class="cta-button">Choose Plan</button>
+  </div>
+</div>
+</body>
+</html>

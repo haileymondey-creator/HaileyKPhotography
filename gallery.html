@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <style>
+        body {
+            background-color:#001b2e;
+            text-align: center;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: xx-large;
+            color: #fffacc;
+        
+        }
+        .column {
+            float:inline-start;
+            width: 250px;
+            padding: 4px;
+            text-align: center;
+            position: relative;
+            display: flex;
+            flex: 33.33%;
+            max-width: 33.33%;
+            box-sizing: border-box;
+            gap: 0;
+            object-fit:contain;
+
+          }
+          .column img {
+            width: auto; /* Makes image fill the width of its column container */
+            height: 400px; /* **Fixed height for consistent size** - adjust as needed */
+            object-fit:cover; /* **Crucial** - scales the image to cover the container area without stretching, cropping as necessary */
+            display:flex;
+            flex-wrap: wrap;/* Removes default bottom margin of images */
+            margin-bottom: 8px; /* Space between images within the same column */
+        }
+        
+        
+          
+          /* Clear floats after image containers */
+          .row::after {
+            clear: both;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 4px;
+            text-align: center;
+            position: relative;
+            background-repeat: no-repeat;
+          }
+          .topnav {
+            overflow: hidden;
+            background-color: rgba(248, 247, 247, 0.1); /* Semi-transparent background */
+            color: white;
+          }
+          
+          /* Navbar links */
+          .topnav a {
+            float: right;
+            justify-content: baseline;
+            color: white;
+            text-align: center;
+            padding: 5px 10px;
+            text-decoration:wavy;
+            font-size: 20px;
+            font-family:'Courier New', Courier, monospace;
+          }
+        
+
+    </style>
+</head>
+<body>
+    <header> 
+        <section>
+            <div class="contact-content">
+                    <div class="bg-img">
+                        <div class="container">
+                          <div class="topnav">
+                            <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/featuredcategories.html"> Featured Categories</a>
+                            <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/reviews.html">Reviews</a>
+                            <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/blog.html">Blog</a>
+                            <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/pricing2.html">Pricing</a>
+                            <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/gallery.html">Gallery</a>
+                            <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/contact.html">Contact</a>
+                            <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/about.html">About the Artist</a>
+                            <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/index1.html">Home</a> 
+                          </div>
+                        </div>
+                    </div>
+                    <h1> The Gallery</h1> 
+                </section>
+
+
+    </header>
+    <main>
+        <section id="gallery">
+                    <div class="row">
+                        <div class="column">
+                          <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3473.JPG" alt="Senior sitting on ledge" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3751.JPG" alt="Sunset at the beach" style="width:100%;">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/Image 2.JPG" alt="Sunset at the beach" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3545.jpg" alt="Young man jumping off rocks" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3575.JPG" alt="Grandparents and grandson" style="width:100%">
+                          </div>
+                          <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3362.jpg" alt="Class ring" style="width:100%">
+                          </div>
+                          <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/Image.JPG" alt="Sunset at the beach" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3051.JPG" alt="Sunset at the beach" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3053.JPG" alt="Sunset at the beach" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5318.jpg" alt="Sea shells on the beach" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5321.jpg" alt="The pier and the beach" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3431.jpg" alt="Young man jumping in the air" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5328.jpg" alt="The beach and condos" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5319.jpg" alt="Sea shells at sunset" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5324.jpg" alt="The beach on a hazy day" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5317.jpg" alt="A dog" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5322.jpg" alt="Beach wih condos in the back" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3378.jpg" alt="Young man squatted down looking out" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5320.jpg" alt="Sea shells on the beack" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3339.jpg" alt="Young man laying on the edge of the lake pier" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_4024.jpg" alt="Little boy looking through beach sand" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3893.jpg" alt="Little boy tossed in the air" style="width:100%">
+                        </div>
+                        <div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3540.JPG" alt="Grandpa and Grandson" style="width:100%">
+                        </div><div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_5326.jpg" alt=" A beautiful flower" style="width:100%">
+                        </div><div class="column">
+                            <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_4319.jpg" alt="The beach" style="width:100%">
+                        </div>
+                         </div><div class="column">
+                        <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3399.jpg" alt="A young man and baby" style="width:100%">
+                        </div>
+                         </div><div class="column">
+                        <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_4036.jpg" alt="A little boy at sunset" style="width:100%">
+                        </div>
+                        </div><div class="column">
+                        <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_4020.jpg" alt="Little boy digging through beach sand" style="width:100%">
+                        </div>
+                        </div><div class="column">
+                        <img src="/Users/haileyrevis/Desktop/College Classes/DIG 2100/website practice/images/IMG_3436.JPG" alt="Portrait of young man" style="width:100%">
+                        </div>
+                      </div>
+
+        </section>
+        
+        
+    </main>
+</body>
+</html>

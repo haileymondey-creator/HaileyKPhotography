@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <style>
+        body {
+            background-color: #aaba9e;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            text-align: center;
+            color:#001b2e;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: larger;
+            font-style: bold;
+
+
+        }
+    
+        input[type="submit"] {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 16px;
+            color:white;
+            background-color: #001b2e;
+            
+            
+            
+        }
+        .background-image {
+            /* Make the background image cover the entire container */
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        hero-section {
+            /* Set the container to be relative, so we can absolutely position children inside it */
+            position: relative;
+            /* Define the size of the area where the image and logo will sit */
+            width: 100%;
+            height: 60vh; /* Example height, adjust as needed */
+            overflow: hidden;/* Hides parts of background image that might spill over */
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+        }
+        .overlay-image {
+            position: absolute;
+            /* Position the image relative to the top-left of the container */
+            top: 10px;    /* Adjust these values to move the image exactly where you want it */
+            left: 50%;
+            transform: translateX(-50%); /* Centers the image horizontally */
+          
+            /* Style the image itself */
+            width: 150px;
+            height: auto;
+            border-radius: 50%; /* Example: Makes it a circle */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+          }
+          
+        .contact-content {
+            position: relative; 
+            z-index: 0; 
+        
+          }
+        
+        .topnav {
+            overflow: hidden;
+            background-color: rgba(248, 247, 247, 0.1); 
+            color: white;
+          }
+          
+          
+          .topnav a {
+            float: right;
+            justify-content: baseline;
+            color: white;
+            text-align: center;
+            padding: 5px 10px;
+            text-decoration:wavy;
+            font-size: 20px;
+            font-family:'Courier New', Courier, monospace;
+          }
+    
+        
+        .submit-button {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+            font-weight: bold;
+            color: #001b2e;
+        
+            
+        }
+    
+        
+        .form-action-link {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 20px;
+            text-decoration: wavy;
+            color: #001b2e;
+        }
+       
+      
+    </style>
+</head>
+<body>
+    <header> 
+            <section>
+                    
+        <div class="contact-content">
+                <div class="bg-img">
+                    <div class="container">
+                      <div class="topnav">
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/featuredcategories.html"> Featured Categories</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/reviews.html">Reviews</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/blog.html">Blog</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/pricing2.html">Pricing</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/gallery.html">Gallery</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/contact.html">Contact</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/about.html">About the Artist</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/index1.html">Home</a>
+                      </div>
+                    </div>
+                </div>
+
+                <h1 style="font-family: 'Courier New', Courier, monospace; font-size:16; color:#001b2e;"> 
+                    Get in touch!</h1>
+        <section id="hero">
+         <form action="https://api.web3forms.com/submit" method="POST">
+         <input type="hidden" name="access_key" value="141915df-bd19-4df3-b8d8-dcaea25e6157">
+         <label for="name">Name:</label><br>
+         <input type="text" id="name" name="name" required><br><br>
+    
+         <label for="haileyrevis@gmail.com">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+    
+                <label for="subject">Subject:</label><br>
+                <input type="text" id="subject" name="subject"><br><br>
+    
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea><br><br>
+    
+                <input type="submit" value="Send Message">
+            </form>
+            </section>
+</header>
+        
+        
+    
+
+
+
+</body>
+</html>

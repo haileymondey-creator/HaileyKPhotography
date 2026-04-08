@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #aaba9e;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-size: large;
+        }
+        
+        .container {
+            max-width: 1250px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #E2CF78;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #001b2e;
+            text-align: center;
+        }
+        
+        h1, h2 {
+            color: #001b2e;
+        }
+        
+        /* Form styling */
+        .review-form form {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        label {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        input, select, textarea {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #CEDADA;
+            border-radius: 4px;
+            width: 90%; /* Adjust width for optimal display */
+        }
+        
+        button {
+            background-color: #001b2e;
+            color: #E2CF78;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: fit-content;
+        }
+        
+        button:hover {
+            background-color: #0056b3;
+        }
+        
+        /* Reviews display styling */
+        .review-item {
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: none;
+        }
+        
+        .reviewer-name {
+            margin: 0;
+            color: #001b2e;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        
+        .review-rating {
+            color: white;
+            margin: 5px 0;
+        }
+        
+        .review-rating .fas.checked {
+            color: white;
+        }
+        
+        .review-rating .fas:not(.checked) {
+            color: #001b2e;
+        }
+        
+        .review-comment {
+            margin: 0;
+            color: #001b2e;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .topnav {
+            overflow: hidden;
+            background-color: rgba(248, 247, 247, 0.1); /* Semi-transparent background */
+            color: white;
+          }
+          
+          /* Navbar links */
+          .topnav a {
+            float: right;
+            justify-content: baseline;
+            color: #001b2e;
+            text-align: center;
+            padding: 5px 10px;
+            text-decoration:wavy;
+            font-size: 20px;
+            font-family:'Courier New', Courier, monospace;
+          }
+    
+
+
+    </style>
+</head>
+<body>
+    <header> 
+        <section>
+            <div class="contact-content">
+                <div class="bg-img">
+                    <div class="container">
+                      <div class="topnav">
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/featuredcategories.html"> Featured Categories</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/reviews.html">Reviews</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/blog.html">Blog</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/pricing2.html">Pricing</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/gallery.html">Gallery</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/contact.html">Contact</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/about.html">About the Artist</a>
+                        <a href="file:///Users/haileyrevis/Desktop/College%20Classes/DIG%202100/website%20practice/index1.html">Home</a> 
+                      </div>
+                    </div>
+                </div>
+                <h1> How'd we do?</h1>
+            </section>
+
+
+    </header>
+    <div class="container">
+        <h1>Leave a Review</h1>
+        
+        <!-- Review Submission Form -->
+        <div class="review-form">
+            <form action="#" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="user_name" required>
+
+                <label for="rating">Rating:</label>
+                <!-- This could be a dropdown or stars using JS/CSS -->
+                <select id="rating" name="user_rating">
+                    <option value="5">5 Stars</option>
+                    <option value="4">4 Stars</option>
+                    <option value="3">3 Stars</option>
+                    <option value="2">2 Stars</option>
+                    <option value="1">1 Star</option>
+                </select>
+
+                <label for="review-text">Review:</label>
+                <textarea id="review-text" name="user_review" rows="4" required></textarea>
+
+                <button type="submit">Submit Review</button>
+            </form>
+        </div>
+
+        <!-- Existing Reviews Display Section -->
+        <div class="reviews-container" id="reviews-container">
+            <h2>Customer Reviews</h2>
+            <!-- Example Review Item (will be styled with CSS) -->
+            <div class="review-item">
+                <p class="reviewer-name"><strong>Paula Revis</strong></p>
+                <p class="review-rating">
+                    <i class="fas fa-star checked"></i>
+                    <i class="fas fa-star checked"></i>
+                    <i class="fas fa-star checked"></i>
+                    <i class="fas fa-star checked"></i>
+                    <i class="fas fa-star"></i> 
+                </p>
+                <p class="review-comment">"Great product, highly recommend it!"</p>
+                <div data-romw-token="yPF8dHI4atGcJLwe7NOYpdBSifcIQM3ZV8CNn5PlJ35o7X7o0F" data-romw-lazy></div>
+    
+        <script src="https://reviewsonmywebsite.com/js/v2/embed.js?id=4a24b3ba631386ba5f4ec3ef018ac9ca" type="text/javascript" defer></script>
+  
+            </div>
+</body>
+</html>
